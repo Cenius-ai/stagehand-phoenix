@@ -1,0 +1,20 @@
+# Elixir / Mix build output
+/_build/
+/cover/
+/deps/
+/doc/
+/.fetch
+erl_crash.dump
+*.ez
+*.beam
+/config/*.secret.exs
+.elixir_ls/
+
+# Local configuration and secrets
+.env
+.env.local
+
+# SQLite databases (created by install.sh / mix ecto.setup)
+*.db
+*.db-shm
+*.db-wal
