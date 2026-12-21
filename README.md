@@ -33,7 +33,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-`install.sh` takes care of packages and initial data in a single pass; nothing else is required before launching. The Elixir/Phoenix codebase (112 files) is self-contained — no external services needed to evaluate it. Top-level layout: `config/`, `lib/`, `priv/`, `test/`. For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
+`install.sh` takes care of packages and initial data in a single pass; nothing else is required before launching. The Elixir/Phoenix codebase (99 files) is self-contained — no external services needed to evaluate it. Top-level layout: `config/`, `lib/`, `priv/`, `test/`. For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
 
 ## Features
 
